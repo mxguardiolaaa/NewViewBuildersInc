@@ -61,3 +61,33 @@ footer {
     margin: 8px;
   }
 }
+ body {
+  background-color: var(--background);
+  color: var(--text);
+}
+
+header,
+footer {
+  background-color: var(--primary);
+}
+
+h2 {
+  color: var(--primary);
+}
+
+button,
+.btn {
+  display: inline-block;
+  background-color: var(--secondary);
+  color: var(--white);
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+button:hover,
+.btn:hover {
+  background-color: var(--primary);
+}
